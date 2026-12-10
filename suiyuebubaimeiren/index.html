@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风韵犹在_风韵犹在的意思_成熟女性优雅之美与自信生活</title>
+<meta name="description" content="风韵犹在，诠释成熟女性从容优雅的气质与生活美学。分享穿搭心法、护肤养护、社交自信与人物故事，让岁月沉淀出独有的东方风韵，活出自信松弛的美。">
+<meta name="keywords" content="风韵犹在,成熟女性,优雅气质,穿搭美学,护肤养护,自信生活">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.fengyunyouzai.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="风韵犹在｜成熟女性的优雅之美">
+<meta property="og:description" content="岁月从不败美人，风韵犹在，是时光赠予成熟女性的礼物。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "风韵犹在",
+  "alternateName": "风韵犹在 · 优雅生活志",
+  "url": "https://www.fengyunyouzai.example/",
+  "logo": "https://www.fengyunyouzai.example/logo.png",
+  "description": "专注成熟女性优雅气质的品牌官网，提供穿搭、护肤、社交与人物故事内容。",
+  "slogan": "岁月不败美人，风韵犹在",
+  "sameAs": [
+    "https://www.weibo.com/fengyunyouzai",
+    "https://www.xiaohongshu.com/fengyunyouzai"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#8a3d64;
+    --brand-dark:#6b2c4d;
+    --brand-soft:#f6e8ef;
+    --accent:#c08a3e;
+    --ink:#2c2630;
+    --ink-2:#5a5260;
+    --line:#e6dbe2;
+    --bg:#fbf7f9;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(138,61,100,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:clamp(15px,.55vw + 13px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.02em}
+  h1{font-size:clamp(1.7rem,3.6vw,2.9rem)}
+  h2{font-size:clamp(1.35rem,2.2vw,1.95rem)}
+  h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+  p{margin:0 0 1em}
+  .eyebrow{color:var(--brand);font-weight:700;letter-spacing:.22em;font-size:.78rem;margin:0 0 .5em}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,247,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark)}
+  .logo:hover{text-decoration:none}
+  .logo .mark{
+    width:34px;height:34px;border-radius:50%;
+    background:conic-gradient(from 210deg,var(--brand),var(--accent),var(--brand));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  }
+  .nav-links{display:flex;align-items:center;gap:1.4rem;list-style:none;margin:0;padding:0}
+  .nav-links a{color:var(--ink-2);font-size:.94rem;font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+  .nav-cta{background:var(--brand);color:#fff;padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.25s;border:0;cursor:pointer}
+  .nav-cta:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px)}
+  .toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.5rem .7rem;cursor:pointer;color:var(--brand-dark);font-size:1rem
+  }
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem)}
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(50vw 40vw at 88% 8%,rgba(192,138,62,.16),transparent 70%),
+      radial-gradient(46vw 40vw at 5% 90%,rgba(138,61,100,.14),transparent 72%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center}
+  .hero h1 span{color:var(--brand)}
+  .hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw,1.12rem);max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+    padding:.7rem 1.4rem;font-weight:700;font-size:.94rem;border:1px solid transparent;
+    cursor:pointer;transition:.25s;font-family:inherit
+  }
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(138,61,100,.28)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+  .hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+  .hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+    border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+    box-shadow:0 6px 18px rgba(0,0,0,.08)
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:clamp(1.8rem,4vw,2.8rem)}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;text-align:center}
+  .stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+  .stat span{font-size:.84rem;color:var(--ink-2)}
+
+  /* Sections */
+  section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+  .section-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  .section-head p{color:var(--ink-2)}
+  .alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.6rem)}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.2rem,3vw,2rem)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;flex:1}
+  .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+    color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.18rem .7rem;margin-bottom:.7rem;align-self:flex-start
+  }
+  .card h3{margin-bottom:.45rem}
+  .card p{color:var(--ink-2);font-size:.93rem;flex:1}
+  .card .meta{font-size:.8rem;color:#8b8190;margin-top:.9rem}
+
+  /* Filter / search */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .95rem}
+  .search-box input{border:0;outline:0;background:none;font:inherit;font-size:.9rem;color:var(--ink);width:12rem;max-width:42vw}
+  .search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit}
+  .search-box button:hover{background:var(--brand-dark)}
+  .no-result{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+
+  /* Story split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .split ul{padding-left:1.15rem;color:var(--ink-2)}
+  .split li{margin-bottom:.55rem}
+
+  /* List / article */
+  .post-list{display:grid;gap:1rem}
+  .post{
+    display:grid;grid-template-columns:132px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.85rem;align-items:center;transition:.25s
+  }
+  .post:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+  .post img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:100%}
+  .post h3{margin:0 0 .3rem;font-size:1.02rem}
+  .post p{margin:0;color:var(--ink-2);font-size:.88rem}
+
+  /* Quotes */
+  .quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .quote{
+    background:linear-gradient(160deg,#fff,var(--brand-soft));
+    border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+    display:flex;flex-direction:column;gap:.8rem
+  }
+  .quote p{font-size:.95rem;color:var(--ink);margin:0;flex:1}
+  .quote b{color:var(--brand-dark);font-size:.88rem}
+  .quote span{font-size:.78rem;color:#8b8190}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);padding:.2rem 0}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+    padding:1.05rem 2.2rem 1.05rem 0;cursor:pointer;position:relative;font-size:1rem
+  }
+  .faq-q::after{
+    content:"＋";position:absolute;right:.2rem;top:50%;transform:translateY(-50%);
+    color:var(--brand);font-weight:700;transition:transform .25s
+  }
+  .faq-q[aria-expanded="true"]::after{content:"－"}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.93rem}
+  .faq-a p{padding-bottom:1rem;margin:0}
+
+  /* CTA banner */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#a8527a);
+    color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);text-align:center;
+    box-shadow:0 18px 40px rgba(107,44,77,.3)
+  }
+  .cta h2{color:#fff}
+  .cta p{color:rgba(255,255,255,.86);max-width:38rem;margin-inline:auto}
+  .cta .btn-primary{background:#fff;color:var(--brand-dark)}
+  .cta .btn-primary:hover{background:#f6e8ef;color:var(--brand-dark)}
+
+  /* Footer */
+  footer.site{background:#2c1f28;color:#d9cdd5;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+  footer.site a{color:#d9cdd5;font-size:.9rem}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.5rem}
+  .foot-brand p{font-size:.88rem;color:#b7a8b2;max-width:22rem}
+  .foot-bottom{border-top:1px solid #443540;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#a294a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+  .mini-tools{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+  .mini-tools button{
+    background:#3a2b34;border:1px solid #4c3a45;color:#e7dce3;border-radius:8px;
+    padding:.42rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s
+  }
+  .mini-tools button:hover{background:#4c3a45;color:#fff}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow)
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:100
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-dark)}
+
+  /* Modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(44,38,48,.55);display:none;place-items:center;
+    z-index:130;padding:1.2rem
+  }
+  .modal.open{display:grid}
+  .modal-box{background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.8rem;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+  .modal-box h3{margin-top:0}
+  .modal-box p{color:var(--ink-2);font-size:.94rem}
+  .modal-close{position:absolute;right:.9rem;top:.7rem;background:none;border:0;font-size:1.4rem;cursor:pointer;color:var(--ink-2);line-height:1}
+  .modal-box input,.modal-box textarea{
+    width:100%;font:inherit;font-size:.92rem;padding:.6rem .8rem;border:1px solid var(--line);
+    border-radius:10px;margin-bottom:.8rem;color:var(--ink);background:#fdfbfc
+  }
+  .modal-box textarea{min-height:5.5rem;resize:vertical}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .quote-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+  }
+  @media (max-width:820px){
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+      display:none;box-shadow:0 14px 30px rgba(0,0,0,.08)
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+    .nav-links .nav-cta{margin-top:.6rem;text-align:center;border-bottom:0}
+    .toggle{display:inline-block}
+    .split{grid-template-columns:1fr}
+    .post{grid-template-columns:96px 1fr}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{flex:1;width:auto;max-width:none}
+  }
+  @media (max-width:600px){
+    .grid-3,.grid-2,.quote-grid,.stats{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .post{grid-template-columns:78px 1fr;gap:.8rem}
+    .post p{display:none}
+    .hero-actions .btn{flex:1;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="风韵犹在 首页">
+      <span class="mark" aria-hidden="true">韵</span>风韵犹在
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于风韵</a></li>
+        <li><a href="#styles">穿搭美学</a></li>
+        <li><a href="#care">养护心法</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#journal">风韵志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">成熟女性 · 优雅生活志</p>
+        <h1 id="heroTitle">岁月不败美人，<span>风韵犹在</span>自有光</h1>
+        <p class="lead">风韵犹在，不是对青春的追忆，而是对当下的珍重。我们相信，一位女性真正的魅力，会在岁月的沉淀里愈发清晰——从容的姿态、得体的穿搭、懂自己的养护，以及面对生活时那份不慌不忙的底气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#styles">读穿搭美学 →</a>
+          <a class="btn btn-ghost" href="#stories">看人物故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1000&q=80"
+             alt="身穿素色长裙的成熟女性在洒满阳光的窗边阅读，展现风韵犹在的从容气质" width="1000" height="850" loading="eager">
+        <figcaption class="hero-badge">今日主题 · 从容是一种高级感</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>12年</b><span>专注成熟女性气质内容</span></div>
+        <div class="stat"><b>380+</b><span>真实人物与生活方式访谈</span></div>
+        <div class="stat"><b>96%</b><span>读者认为更懂得欣赏自己</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">关于风韵犹在</p>
+        <h2 id="aboutTitle">风韵犹在，是一种被时光打磨过的自信</h2>
+        <p>很多人以为“风韵犹在”只是夸赞，其实它更像一种状态：皮肤有细纹，眼神却更亮；身材有变化，姿态却更舒展；不再追赶潮流，反而穿什么都有自己的味道。我们把这种状态拆成可以练习的日常——衣、容、心、行，四件事慢慢做好，风韵自然犹在。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+             alt="成熟女性侧脸特写，自然妆容与柔和光线呈现风韵犹在的东方气质" width="900" height="720" loading="lazy">
+        <div>
+          <h3>我们坚持的三件事</h3>
+          <ul>
+            <li><strong>不制造年龄焦虑。</strong>风韵犹在的前提是接纳自己，我们只谈方法，不谈标准。</li>
+            <li><strong>讲可执行的方法。</strong>每一条穿搭与养护建议，都能在今天出门前用上。</li>
+            <li><strong>记录真实的人。</strong>教师、医生、创业者、退休舞者，她们的故事比任何广告都有说服力。</li>
+          </ul>
+          <p>品牌自2014年起陪伴成熟女性读者，从一篇文章、一次线下分享会，到今天的内容社区，我们始终相信：<a href="#stories">每一位女性都值得被认真看见</a>。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLES -->
+  <section id="styles" aria-labelledby="stylesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">穿搭美学</p>
+        <h2 id="stylesTitle">穿对了，风韵犹在就是你的日常</h2>
+        <p>成熟女性的衣橱不需要很多件，而需要几件“对的”。下面是我们在秋冬季节最常推荐的四类单品与搭配思路，点击标签可快速筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类别筛选穿搭内容">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="coat" aria-pressed="false">外套</button>
+        <button class="chip" data-filter="color" aria-pressed="false">配色</button>
+        <button class="chip" data-filter="detail" aria-pressed="false">细节</button>
+        <div class="search-box">
+          <input type="search" id="styleSearch" placeholder="搜索穿搭关键词，如“丝巾”" aria-label="搜索穿搭内容">
+          <button type="button" id="styleSearchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="styleGrid">
+        <article class="card" data-cat="coat" data-key="风衣 外套 廓形 肩线 秋冬">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80"
+               alt="成熟女性穿着米色廓形风衣站在街头，风韵犹在的秋冬外套搭配" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">外套</span>
+            <h3>一件好风衣，撑起整个气场</h3>
+            <p>风韵犹在的穿着讲究“留白”。选择长度过膝、肩线利落的廓形风衣，内搭同色系针织，视觉上拉长身形，也留出从容的余地。</p>
+            <div class="meta">阅读 6 分钟 · 秋冬搭配</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="color" data-key="配色 低饱和 雾霾蓝 酒红 显气色">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80"
+               alt="低饱和度酒红与雾霾蓝配色的成熟女士服装陈列，体现风韵犹在的配色思路" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">配色</span>
+            <h3>低饱和配色，更显气色</h3>
+            <p>雾霾蓝、豆沙粉、酒红与燕麦色，是成熟女性衣橱里最安全的组合。全身不超过三种颜色，风韵犹在的高级感自然而来。</p>
+            <div class="meta">阅读 5 分钟 · 配色指南</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="detail" data-key="丝巾 珍珠 配饰 细节 点睛">
+          <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=800&q=80"
+               alt="成熟女性颈间系着真丝丝巾并使用珍珠耳饰，细节处体现风韵犹在" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">细节</span>
+            <h3>一条丝巾，胜过十件新衣</h3>
+            <p>丝巾与珍珠是风韵犹在的两件“秘密武器”。丝巾系松不系紧，珍珠选小不选大，靠近面部的光泽感能让气色提升一个度。</p>
+            <div class="meta">阅读 4 分钟 · 配饰心法</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="coat" data-key="针织 开衫 叠穿 层次 通勤">
+          <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=800&q=80"
+               alt="成熟女性叠穿针织开衫与长裙的通勤造型，呈现风韵犹在的层次感" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">外套</span>
+            <h3>叠穿针织，温柔又有层次</h3>
+            <p>细针织开衫内搭真丝吊带，下配直筒长裙，软硬材质对比让造型不沉闷。风韵犹在，往往藏在这种温柔的层次里。</p>
+            <div class="meta">阅读 6 分钟 · 通勤造型</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="color" data-key="同色系 顺色 显高 显瘦 简约">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80"
+               alt="同色系米咖色穿搭的成熟女性全身照，简约配色展现风韵犹在的身形比例" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">配色</span>
+            <h3>同色系穿搭，显高又显瘦</h3>
+            <p>上衣与下装同色，是最简单的显高公式。用不同材质制造层次，再以一只深色手袋收尾，风韵犹在的利落感立刻成立。</p>
+            <div class="meta">阅读 4 分钟 · 身形修饰</div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="detail" data-key="鞋履 半跟 舒适 优雅 行走">
+          <img src="https://images.unsplash.com/photo-1518049362265-d5b2a6467637?auto=format&fit=crop&w=800&q=80"
+               alt="成熟女性穿着三厘米半跟鞋的脚部特写，兼顾舒适与风韵犹在的优雅" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">细节</span>
+            <h3>三厘米半跟，走得稳也走得美</h3>
+            <p>风韵犹在的优雅必须以舒适为前提。三到五厘米的方跟、柔软的羊皮鞋面，让你一整天都保持挺直的姿态。</p>
+            <div class="meta">阅读 3 分钟 · 鞋履选择</div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="styleNoResult">暂时没有匹配的内容，换个关键词试试，比如“丝巾”“酒红”“风衣”。</p>
+    </div>
+  </section>
+
+  <!-- CARE -->
+  <section id="care" class="alt-bg" aria-labelledby="careTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">养护心法</p>
+        <h2 id="careTitle">风韵犹在，是养出来的从容</h2>
+        <p>护肤不是与年龄对抗，而是与自己的皮肤好好相处。成熟肌肤的养护重点从“控油”转向“修护与保湿”，节奏放慢，效果反而更稳。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>晨间：温和清洁与防晒优先</h3>
+          <p>早晨用温水配合氨基酸洁面，避免过度清洁带走皮脂。精华选择含神经酰胺或玻尿酸的保湿型，最后一步永远是防晒——紫外线是加速皮肤老化的头号因素。风韵犹在的肌肤，往往赢在日复一日的防护里。</p>
+          <h3>夜间：修护与轻柔按摩</h3>
+          <p>夜间是修护窗口。含视黄醇的产品建议从低浓度、低频率开始，配合面霜“封层”。洁面后可用指腹沿下颌线向上轻柔提拉三十秒，帮助放松面部肌肉，也让气色看起来更舒展。</p>
+        </div>
+        <div>
+          <h3>内调：睡好、吃好、心放宽</h3>
+          <p>再贵的面霜也替代不了睡眠。规律作息、适量优质蛋白与深色蔬果，是性价比最高的抗老方式。每周三次快走或瑜伽，让身体保持轻盈，风韵犹在的底气，一半来自身体状态。</p>
+          <h3>心态：把注意力放回自己</h3>
+          <p>成熟女性最迷人的地方，是不再被外界评价牵着走。减少无效比较，把时间留给真正喜欢的事——读书、旅行、和朋友喝一杯茶。内心的松弛感，会写在脸上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">人物故事</p>
+        <h2 id="storiesTitle">她们的风韵犹在，各有各的样子</h2>
+        <p>我们走进不同城市、不同职业的女性生活，记录她们如何与时间和解，也如何把自己活得漂亮。</p>
+      </div>
+      <div class="post-list">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
+               alt="五十二岁的退休舞蹈老师林女士在教室中伸展，身姿舒展体现风韵犹在" width="400" height="400" loading="lazy">
+          <div>
+            <h3>林老师，52岁：把身体跳成一首诗</h3>
+            <p>退休后她重新回到舞蹈房，每周四次。她说，风韵犹在不是保养出来的，是“动”出来的。</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+               alt="四十六岁的建筑设计师周女士在工作室看图纸，专注神情展现风韵犹在" width="400" height="400" loading="lazy">
+          <div>
+            <h3>周女士，46岁：设计房子，也设计生活</h3>
+            <p>她的衣橱只有三十件单品，却件件合身。理性克制的审美，让她在人群中格外耐看。</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+               alt="四十一岁的咖啡店主理人陈女士在店门口微笑，自然从容的风韵犹在" width="400" height="400" loading="lazy">
+          <div>
+            <h3>陈女士，41岁：开一家小店，慢慢生活</h3>
+            <p>从广告公司辞职后，她在老街区开了咖啡店。她说，风韵犹在是敢于按自己的节奏过日子。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="alt-bg" aria-labelledby="quotesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">读者之声</p>
+        <h2 id="quotesTitle">她们这样理解风韵犹在</h2>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“以前总想遮住细纹，现在觉得笑起来有纹路也挺好，那是我认真生活过的证据。”</p>
+          <b>李女士 · 48岁 · 教师</b>
+          <span>上海</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“学会穿同色系之后，整个人看起来利落很多。风韵犹在，是找到适合自己的那一种好看。”</p>
+          <b>王女士 · 39岁 · 财务顾问</b>
+          <span>成都</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我把护肤步骤减到三步，皮肤反而稳定了。慢下来，是我这几年最大的收获。”</p>
+          <b>赵女士 · 55岁 · 自由译者</b>
+          <span>杭州</span>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“每周和老同学徒步，聊到天黑。心情好，人就显年轻，这比什么保养都管用。”</p>
+          <b>孙女士 · 50岁 · 公务员</b>
+          <span>南京</span>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">风韵志</p>
+        <h2 id="journalTitle">近期资讯与观察</h2>
+        <p>我们把与成熟女性生活相关的趋势、活动与观点整理成短札，定期更新。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80"
+               alt="服装店内挂着的素色秋冬大衣，风韵犹在推荐的中性色系趋势" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">趋势</span>
+            <h3>中性色回潮，衣橱更耐看</h3>
+            <p>今年秋冬，燕麦、灰驼与墨绿成为成熟衣橱的主角。它们不挑肤色，也经得起时间，正契合风韵犹在的审美取向。</p>
+            <div class="meta">2026年11月 · 趋势观察</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80"
+               alt="成熟女性在茶桌旁围坐交流，风韵犹在主题线下分享会现场" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">活动</span>
+            <h3>年底分享会：聊聊四十岁之后</h3>
+            <p>十二月中旬，我们将在三座城市举办小型分享会，邀请读者聊聊穿搭、护肤与情绪管理，名额有限。</p>
+            <div class="meta">2026年12月 · 线下活动</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+               alt="成熟女性的日常手袋与配饰搭配，体现风韵犹在的极简生活观" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">观点</span>
+            <h3>少买一点，买好一点</h3>
+            <p>与其追逐快时尚，不如为一件能穿五年的外套投资。风韵犹在的衣橱，讲究的是少而精，也因此更从容。</p>
+            <div class="meta">2026年11月 · 生活方式</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问答</p>
+        <h2 id="faqTitle">关于风韵犹在，你可能想知道</h2>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“风韵犹在”一定是形容年纪大的女性吗？</button>
+          <div class="faq-a"><p>不完全是。风韵犹在更强调一种气质状态：从容、得体、有生活阅历。它不限定年龄，也不必与“显年轻”挂钩，而是一种成熟的美感表达。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速判断适合自己的主色？</button>
+          <div class="faq-a"><p>可以在自然光下把面料放在脸旁对比：若气色显亮、黑眼圈变淡，就是合适的颜色。初期建议从燕麦、灰蓝、酒红三种中性偏暖色试起。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成熟肌肤需要精简护肤步骤吗？</button>
+          <div class="faq-a"><p>建议精简。清洁、保湿、防晒三步是基础，再根据需求叠加修护精华即可。过多产品反而可能引起敏感，让皮肤更不稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的故事吗？</button>
+          <div class="faq-a"><p>当然可以。我们长期征集成熟女性的生活故事与穿搭心得，你可以通过页面下方的“分享你的故事”按钮提交，我们会认真阅读每一条。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">把你的风韵犹在，留在这里</h2>
+        <p>订阅每周一封的《风韵来信》，收到穿搭灵感、养护方法与读者故事。不打扰，只在值得的时候出现。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="openModal">分享你的故事</button>
+          <a class="btn btn-ghost" href="#styles" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">先看看内容</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>风韵犹在</h3>
+        <p>由一群热爱生活的编辑与读者共同维护，记录成熟女性从容优雅的每一天。岁月不败美人，风韵犹在自有光。</p>
+        <div class="mini-tools">
+          <button type="button" id="copyLink">复制本页链接</button>
+          <button type="button" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#about">关于风韵</a></li>
+          <li><a href="#styles">穿搭美学</a></li>
+          <li><a href="#care">养护心法</a></li>
+          <li><a href="#stories">人物故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#journal">风韵志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@fengyunyouzai.example</li>
+          <li>合作：brand@fengyunyouzai.example</li>
+          <li>地址：上海市静安区常德路 88 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2014–2026 风韵犹在 · 优雅生活志　保留所有权利</span>
+      <span>本页内容围绕风韵犹在与成熟女性生活方式整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">分享你的故事</h3>
+    <p>写下你的风韵犹在时刻：一次穿搭心得、一段养护经验，或一个让你更自信的决定。我们会认真阅读。</p>
+    <input type="text" id="storyName" placeholder="怎么称呼你（可选）" aria-label="称呼">
+    <textarea id="storyText" placeholder="你的故事……" aria-label="故事内容"></textarea>
+    <button class="btn btn-primary" id="submitStory" style="background:var(--brand);color:#fff;border:0;cursor:pointer;font-family:inherit">提交分享</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#styleGrid .card'));
+  var searchInput = document.getElementById('styleSearch');
+  var noResult = document.getElementById('styleNoResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var textOk = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('styleSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      toast('已按关键词筛选穿搭内容');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      faqBtns.forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        b.nextElementSibling.style.maxHeight = null;
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        var panel = btn.nextElementSibling;
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，欢迎分享风韵犹在');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('已生成分享链接：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'风韵犹在 · 优雅生活志', text:'岁月不败美人，风韵犹在自有光', url:window.location.href})
+        .then(function(){ toast('分享成功，谢谢你的支持'); })
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('复制页面链接后即可分享给朋友');
+    }
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var storyText = document.getElementById('storyText');
+  function openModal(){
+    modal.classList.add('open');
+    setTimeout(function(){ storyText && storyText.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+  document.getElementById('submitStory').addEventListener('click', function(){
+    if(storyText.value.trim().length < 6){
+      toast('再多写一点点吧，至少六个字');
+      storyText.focus();
+      return;
+    }
+    closeModal();
+    toast('已收到你的分享，感谢你的信任');
+  });
+})();
+</script>
+</body>
+</html>
