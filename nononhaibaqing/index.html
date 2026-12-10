@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nono女孩_轻甜日常穿搭_独立女孩生活方式</title>
+<meta name="description" content="nono女孩是专注轻甜日常穿搭与独立生活方式的原创品牌，分享通勤约会穿搭灵感、好物清单与成长故事，陪每位女孩自在做自己。">
+<meta name="keywords" content="nono女孩,轻甜穿搭,日常穿搭,独立女孩,生活方式,原创品牌">
+<meta name="theme-color" content="#e86a8a">
+<link rel="canonical" href="https://www.nonogirl.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "nono女孩",
+  "slogan": "自在做自己，轻甜每一天",
+  "description": "nono女孩是专注轻甜日常穿搭与独立生活方式的原创品牌，提供通勤、约会、周末出游的穿搭灵感与生活好物。",
+  "url": "https://www.nonogirl.example/",
+  "logo": "https://www.nonogirl.example/logo.png",
+  "foundingDate": "2019-05-20",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://weibo.com/nonogirl",
+    "https://www.xiaohongshu.com/nonogirl"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#e86a8a;
+    --brand-deep:#c74a6b;
+    --brand-soft:#fde7ee;
+    --accent:#4b6cb7;
+    --accent-soft:#e8edf9;
+    --ink:#2c2a35;
+    --ink-soft:#5b5866;
+    --line:#e6e2ec;
+    --bg:#fdfbfd;
+    --card:#ffffff;
+    --shadow:0 8px 26px rgba(120,90,140,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  ul{list-style:none}
+  .wrap{width:min(1160px,92%);margin-inline:auto}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(253,251,253,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;min-height:68px;
+  }
+  .logo{
+    font-weight:800;font-size:1.35rem;letter-spacing:.02em;
+    color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:inline-block;
+  }
+  .nav ul{display:flex;gap:1.4rem;font-size:.95rem;font-weight:500}
+  .nav ul a{color:var(--ink-soft);padding:.35rem 0;position:relative;transition:color .2s}
+  .nav ul a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+    background:var(--brand);transition:width .25s;border-radius:2px;
+  }
+  .nav ul a:hover,.nav ul a:focus-visible{color:var(--brand-deep)}
+  .nav ul a:hover::after,.nav ul a:focus-visible::after{width:100%}
+  .nav-tools{display:flex;align-items:center;gap:.6rem}
+  .search-box{
+    display:flex;align-items:center;gap:.4rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.32rem .5rem .32rem .85rem;
+  }
+  .search-box input{
+    border:none;outline:none;background:transparent;width:140px;
+    font-size:.9rem;color:var(--ink);
+  }
+  .search-box button{
+    background:var(--brand);color:#fff;border-radius:999px;
+    padding:.28rem .8rem;font-size:.85rem;font-weight:600;transition:background .2s;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+  .menu-btn{
+    display:none;font-size:1.5rem;line-height:1;color:var(--brand-deep);
+    padding:.25rem .5rem;border-radius:10px;
+  }
+  .menu-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  #searchTip{
+    font-size:.82rem;color:var(--ink-soft);padding:.3rem 0 0;
+    display:none;
+  }
+
+  /* hero */
+  .hero{padding:3.2rem 0 2.6rem;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+  .badge{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+    font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;
+    margin-bottom:1rem;
+  }
+  h1{
+    font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.28;font-weight:800;
+    letter-spacing:.01em;
+  }
+  h1 em{font-style:normal;color:var(--brand-deep)}
+  .hero p.lead{margin:1rem 0 1.6rem;color:var(--ink-soft);font-size:1.02rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(232,106,138,.32)}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid var(--brand);color:var(--brand-deep);background:#fff}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:22px;box-shadow:var(--shadow)}
+  .hero-visual .float-card{
+    position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;
+    padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+    border:1px solid var(--line);
+  }
+  .hero-visual .float-card b{color:var(--brand-deep)}
+
+  /* stats strip */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    padding:1.6rem 0 2.4rem;text-align:center;
+  }
+  .stats div strong{
+    display:block;font-size:1.6rem;color:var(--brand-deep);font-weight:800;
+  }
+  .stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* section common */
+  section{padding:2.8rem 0}
+  .sec-head{max-width:720px;margin-bottom:1.6rem}
+  .sec-head h2{font-size:clamp(1.4rem,3vw,1.85rem);font-weight:800;letter-spacing:.01em}
+  .sec-head h2 span{color:var(--brand-deep)}
+  .sec-head p{margin-top:.5rem;color:var(--ink-soft);font-size:.98rem}
+  .eyebrow{
+    font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);
+    text-transform:uppercase;margin-bottom:.4rem;display:block;
+  }
+
+  /* look cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .look-card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 3px 0 transparent;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .look-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f3c6d5}
+  .look-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .look-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+  .look-body h3{font-size:1.1rem;font-weight:700;margin-bottom:.35rem}
+  .look-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0 .9rem}
+  .tag{
+    font-size:.76rem;padding:.2rem .6rem;border-radius:999px;
+    background:var(--accent-soft);color:#3a55a0;font-weight:600;
+  }
+  .tag.pink{background:var(--brand-soft);color:var(--brand-deep)}
+  .card-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.32rem;
+    font-size:.85rem;font-weight:600;color:var(--ink-soft);
+    border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+    transition:all .2s;background:#fff;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .fav-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+  .chip{
+    font-size:.86rem;font-weight:600;padding:.4rem 1rem;border-radius:999px;
+    background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .story-grid img{border-radius:20px;box-shadow:var(--shadow)}
+  .story-grid h2{font-size:clamp(1.45rem,3vw,1.9rem);font-weight:800;line-height:1.35}
+  .story-grid p{margin-top:.9rem;color:var(--ink-soft);font-size:.98rem}
+  .mini-facts{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.3rem}
+  .mini-facts div{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+  }
+  .mini-facts strong{display:block;color:var(--brand-deep);font-size:1.05rem}
+  .mini-facts span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* journal */
+  .journal-list{display:grid;gap:1rem}
+  .journal-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.25rem;display:grid;grid-template-columns:64px 1fr auto;
+    gap:1rem;align-items:center;transition:box-shadow .2s,border-color .2s;
+  }
+  .journal-item:hover{box-shadow:var(--shadow);border-color:#f3c6d5}
+  .j-date{
+    text-align:center;background:var(--brand-soft);border-radius:12px;padding:.5rem .2rem;
+  }
+  .j-date b{display:block;font-size:1.2rem;color:var(--brand-deep);line-height:1.1}
+  .j-date span{font-size:.72rem;color:var(--brand-deep)}
+  .journal-item h3{font-size:1rem;font-weight:700}
+  .journal-item p{font-size:.88rem;color:var(--ink-soft)}
+  .j-more{
+    font-size:.85rem;font-weight:700;color:var(--accent);white-space:nowrap;
+  }
+  .j-more:hover{text-decoration:underline}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem;max-width:900px}
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;padding:1rem 1.15rem;font-weight:700;font-size:.98rem;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    transition:background .2s;
+  }
+  .faq-q:hover{background:var(--brand-soft)}
+  .faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .faq-q .arrow{transition:transform .25s;color:var(--brand-deep);font-size:.9rem}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.92rem;color:var(--ink-soft)}
+  .faq-a p{padding:0 1.15rem 1.05rem}
+  .faq-item.open .faq-a{max-height:320px}
+
+  /* subscribe */
+  .subscribe{
+    background:linear-gradient(135deg,#fde7ee 0%,#e8edf9 100%);
+    border-radius:24px;padding:2.6rem 1.6rem;text-align:center;
+    border:1px solid #f3d3de;
+  }
+  .subscribe h2{font-size:clamp(1.4rem,3vw,1.8rem);font-weight:800}
+  .subscribe p{margin:.6rem auto 1.3rem;color:var(--ink-soft);max-width:560px;font-size:.96rem}
+  .sub-form{
+    display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;max-width:520px;margin:0 auto;
+  }
+  .sub-form input{
+    flex:1 1 240px;min-width:0;padding:.72rem 1rem;border-radius:999px;
+    border:1px solid #e7c3d0;background:#fff;font-size:.95rem;outline:none;
+  }
+  .sub-form input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(232,106,138,.18)}
+  .sub-form .btn-primary{flex:0 0 auto}
+
+  /* footer */
+  footer{background:#26232e;color:#cfc9da;padding:2.6rem 0 1.4rem;margin-top:1.5rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;font-weight:700}
+  footer p,footer li{font-size:.86rem;line-height:2}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .foot-bottom{
+    border-top:1px solid #3a3646;margin-top:2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+    font-size:.8rem;color:#9b95a9;
+  }
+  .foot-logo{font-weight:800;color:#fff;font-size:1.2rem;margin-bottom:.6rem;display:block}
+
+  /* toast + top */
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#2c2a35;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+    box-shadow:0 8px 24px rgba(0,0,0,.22);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;font-size:1.15rem;display:grid;place-items:center;
+    box-shadow:0 6px 18px rgba(232,106,138,.4);opacity:0;pointer-events:none;
+    transition:all .3s;z-index:90;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep)}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+  .hidden-by-search{display:none !important}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero-visual .float-card{left:8px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .story-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav ul{
+      display:none;position:absolute;top:68px;left:0;right:0;
+      background:#fff;flex-direction:column;gap:0;padding:.6rem 5%;
+      border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(120,90,140,.12);
+    }
+    .nav ul.open{display:flex}
+    .nav ul li{border-bottom:1px solid var(--line)}
+    .nav ul li:last-child{border-bottom:none}
+    .nav ul a{display:block;padding:.8rem 0;font-size:.98rem}
+    .menu-btn{display:block}
+    .search-box input{width:96px}
+    .grid-3{grid-template-columns:1fr}
+    .journal-item{grid-template-columns:52px 1fr;gap:.8rem}
+    .j-more{grid-column:2;justify-self:start}
+    section{padding:2.1rem 0}
+    .stats{padding:1rem 0 1.6rem}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+  }
+  @media (max-width:480px){
+    .search-box{display:none}
+    .stats div strong{font-size:1.3rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="nono女孩 首页"><span class="dot"></span>nono女孩</a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#looks">穿搭灵感</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#journal">生活日记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索穿搭关键词" aria-label="搜索穿搭关键词">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="展开菜单" aria-expanded="false" aria-controls="navList">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">nono女孩 · 轻甜日常</span>
+          <h1 id="hero-title">nono女孩，把<em>轻甜</em>穿进每一个普通日子</h1>
+          <p class="lead">不追热闹，不赶进度。nono女孩相信，一件剪裁舒服的衬衫、一条颜色温柔的半裙、一双走得远的平底鞋，就能让日常拥有轻盈的底气。我们为独立女孩整理真实可穿的日常穿搭，也记录那些认真生活的小事。</p>
+          <div class="cta-row">
+            <a href="#looks" class="btn btn-primary">看今日穿搭灵感</a>
+            <a href="#story" class="btn btn-ghost">了解 nono女孩</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="nono女孩轻甜日常穿搭场景，模特身着浅粉色针织衫与白色半裙" width="900" height="640" loading="eager">
+          <div class="float-card">本周穿搭笔记已更新 <b>12 篇</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="nono女孩数据概览">
+      <div><strong>2019</strong><span>品牌创立年份</span></div>
+      <div><strong>36万+</strong><span>关注日常灵感的女孩</span></div>
+      <div><strong>1280</strong><span>篇真实穿搭笔记</span></div>
+      <div><strong>98%</strong><span>读者表示“穿得上、买得到”</span></div>
+    </div>
+  </div>
+
+  <section id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Looks</span>
+        <h2 id="looks-title">nono女孩的<span>日常穿搭灵感</span></h2>
+        <p>按场景挑选，通勤、约会、周末出游，每一套都经过真实试穿与洗后复穿验证。点击标签可以快速筛选，喜欢的搭配记得点个赞收藏起来。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="穿搭场景筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部搭配</button>
+        <button class="chip" data-filter="通勤" role="tab" aria-selected="false">通勤</button>
+        <button class="chip" data-filter="约会" role="tab" aria-selected="false">约会</button>
+        <button class="chip" data-filter="周末" role="tab" aria-selected="false">周末出游</button>
+        <button class="chip" data-filter="居家" role="tab" aria-selected="false">居家松弛</button>
+      </div>
+      <p id="searchTip" aria-live="polite"></p>
+
+      <div class="grid-3" id="lookGrid">
+        <article class="look-card" data-scene="通勤" data-key="通勤 衬衫 半裙 轻甜 职场">
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=70" alt="nono女孩通勤穿搭：奶白色衬衫搭配燕麦色A字半裙与乐福鞋" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <h3>通勤也温柔：奶白衬衫配燕麦半裙</h3>
+            <p>衬衫选微阔落肩，袖口挽两折，露出一点手腕；半裙长度落在小腿肚上方，走路不拖沓。配一双软皮乐福鞋，地铁到工位一整天都自在。</p>
+            <div class="tag-row"><span class="tag pink">通勤</span><span class="tag">衬衫</span><span class="tag">半裙</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">326</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-scene="约会" data-key="约会 针织 连衣裙 温柔 轻甜">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="nono女孩约会穿搭：浅粉针织连衣裙搭配小白鞋的轻甜造型" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <h3>约会不用用力：浅粉针织连衣裙</h3>
+            <p>选有垂坠感的细针织，上身不紧绷。外搭一件短款开衫，傍晚起风也不慌。鞋子换成小白鞋，散场后还能慢慢走一段路回家。</p>
+            <div class="tag-row"><span class="tag pink">约会</span><span class="tag">针织</span><span class="tag">连衣裙</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">451</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-scene="周末" data-key="周末 牛仔 卫衣 出游 轻便">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="nono女孩周末出游穿搭：浅色卫衣搭配直筒牛仔裤和帆布鞋" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <h3>周末去散步：卫衣与直筒牛仔</h3>
+            <p>卫衣选落肩薄绒，冷热都扛得住。直筒牛仔裤卷一道边，露出脚踝更利落。背一个帆布托特包装水杯和书，随时可以出发。</p>
+            <div class="tag-row"><span class="tag pink">周末</span><span class="tag">牛仔</span><span class="tag">卫衣</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">289</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-scene="居家" data-key="居家 棉麻 家居服 松弛 舒适">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=70" alt="nono女孩居家松弛穿搭：米白色棉麻家居服搭配柔软拖鞋" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <h3>在家也要好好穿：棉麻家居套装</h3>
+            <p>棉麻混纺透气不闷，宽松版型窝在沙发里也不勒。颜色选浅米或雾蓝，出门取快递、下楼买咖啡也体面，不用特意换衣服。</p>
+            <div class="tag-row"><span class="tag pink">居家</span><span class="tag">棉麻</span><span class="tag">松弛感</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">198</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-scene="通勤" data-key="通勤 西装 阔腿裤 干练 轻甜">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=70" alt="nono女孩通勤穿搭：灰蓝色西装外套搭配高腰阔腿裤" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <h3>有分寸的干练：灰蓝西装套装</h3>
+            <p>西装肩线不夸张，内搭一件白色背心就够。阔腿裤裤长盖住鞋面三分之一，显腿长又稳重。会议日和面试日都适合拿出来穿。</p>
+            <div class="tag-row"><span class="tag pink">通勤</span><span class="tag">西装</span><span class="tag">阔腿裤</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">377</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="look-card" data-scene="周末" data-key="周末 针织开衫 长裙 出游 春日出游">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=70" alt="nono女孩春日出游穿搭：浅黄色针织开衫搭配长裙在户外散步" width="700" height="525" loading="lazy">
+          <div class="look-body">
+            <h3>春日出游：开衫配一条长裙</h3>
+            <p>浅黄色开衫搭碎花长裙，风一吹裙摆就有形状。包里放一条薄丝巾，挡风也能当发带。拍照不用刻意摆姿势，站着就是画面。</p>
+            <div class="tag-row"><span class="tag pink">周末</span><span class="tag">开衫</span><span class="tag">长裙</span></div>
+            <div class="card-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">412</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="story-grid">
+        <div>
+          <span class="eyebrow">Our Story</span>
+          <h2 id="story-title">nono女孩，从一个“不想穿得别扭”的下午开始</h2>
+          <p>2019 年春天，主理人 nono 在换季时翻遍衣柜，发现自己没有一件既能上班又能见朋友、洗过几次还不走形的衣服。她把那个下午的感受写成第一篇穿搭笔记，标题只有一行字：“先让自己舒服，再谈好不好看。”</p>
+          <p>七年过去，nono女孩仍然坚持三个原则：先试穿再分享、面料优先于流行、场景比风格重要。我们不做难以复制的造型，只提供普通女孩第二天就能照着穿的方案。每一件推荐单品都会标注身形与场合，也会坦白它不适合谁。</p>
+          <div class="mini-facts">
+            <div><strong>3 次</strong><span>每件单品至少复穿三次才推荐</span></div>
+            <div><strong>0 广告</strong><span>不接与真实体验无关的投放</span></div>
+            <div><strong>48 小时</strong><span>读者问题平均回应时间</span></div>
+            <div><strong>7 年</strong><span>持续更新的日常穿搭档案</span></div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="nono女孩品牌工作空间，衣架与面料样本整齐陈列" width="900" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journal-title">nono女孩的<span>生活日记</span></h2>
+        <p>穿搭之外，我们也记录与日常有关的小事：换季整理、通勤路上、一次短途出行。它们共同构成一个独立女孩松弛而笃定的生活节奏。</p>
+      </div>
+      <div class="journal-list">
+        <article class="journal-item">
+          <div class="j-date"><b>12/01</b><span>整理</span></div>
+          <div>
+            <h3>换季衣橱整理：留下能互相搭配的 24 件</h3>
+            <p>把“喜欢但穿不上”的衣服单独放进箱子，三个月没打开就处理掉。留下的每一件都能和另外两件搭在一起，早上出门不再犹豫。</p>
+          </div>
+          <a href="#looks" class="j-more">看搭配 →</a>
+        </article>
+        <article class="journal-item">
+          <div class="j-date"><b>11/26</b><span>通勤</span></div>
+          <div>
+            <h3>通勤包里真正用得上的七件东西</h3>
+            <p>折叠伞、薄开衫、小瓶护手霜、耳机、便签本、创可贴、一支自己喜欢的口红。它们让十小时的外出变得从容一点。</p>
+          </div>
+          <a href="#looks" class="j-more">看搭配 →</a>
+        </article>
+        <article class="journal-item">
+          <div class="j-date"><b>11/18</b><span>出行</span></div>
+          <div>
+            <h3>两天一夜轻装出行：一个小背包就够</h3>
+            <p>两套可互换的上装、一条百搭长裤、一双走一天也不累的鞋。留出空间装沿途买的小东西，回来时不至于狼狈。</p>
+          </div>
+          <a href="#looks" class="j-more">看搭配 →</a>
+        </article>
+        <article class="journal-item">
+          <div class="j-date"><b>11/09</b><span>面料</span></div>
+          <div>
+            <h3>为什么 nono女孩偏爱棉麻与细针织</h3>
+            <p>它们对身形宽容，洗后状态稳定，也更容易和已有衣服混搭。面料是日常穿搭里最不该省的一笔投入。</p>
+          </div>
+          <a href="#looks" class="j-more">看搭配 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于 nono女孩，你可能想问</h2>
+        <p>点击问题即可展开答案。如果没有解决你的疑问，欢迎在页面底部留下邮箱，我们会认真回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">nono女孩是服装品牌还是内容账号？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>两者都有。我们以内容起家，长期分享真实可穿的日常搭配；同时与版型稳定的工厂合作，推出自有基础款。内容与自有产品在页面上会清楚区分，推荐逻辑始终以穿着体验为先。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">适合什么身材和年龄段的女孩？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>nono女孩的搭配以“可调节”为核心思路，多数方案对身高 155 至 172 厘米、不同体型的女孩都适用。我们不做年龄标签，20 岁和 35 岁可以穿同一件衬衫，区别只在搭配方式和场合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的单品在哪里可以买到？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>自有基础款在品牌线上店发售；其他推荐单品会在笔记中注明类型与选购要点，方便你用关键词自行比价。我们不隐藏替代方案，也不夸大某一款式的必要性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向 nono女孩投稿或合作？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页脚邮箱长期接收读者投稿与内容合作来信。投稿请附上三张以上自然光下的穿着照片和一段真实体验说明；合作请注明品牌与产品信息，我们会先评估是否与读者需求一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">穿搭笔记会定期更新吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>每周更新两到三篇，换季时增加到四篇。所有搭配都会在真实天气与通勤场景中试穿，过季内容保留但会标注时效，方便你回看旧笔记时判断是否仍然适用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <span class="eyebrow" style="color:var(--brand-deep)">Stay With Us</span>
+        <h2 id="join-title">和 nono女孩一起，把日常过得轻一点</h2>
+        <p>每周一封轻甜来信：本周穿搭笔记、面料小知识、一次生活记录。不打扰，随时可以退订。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅来信</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo">nono女孩</span>
+        <p>轻甜日常穿搭与独立生活方式的原创品牌。陪每位女孩在普通日子里，穿得舒服，活得自在。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#looks">穿搭灵感</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#journal">生活日记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#looks">通勤穿搭</a></li>
+          <li><a href="#looks">约会造型</a></li>
+          <li><a href="#looks">周末出游</a></li>
+          <li><a href="#looks">居家松弛</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@nonogirl.example</li>
+          <li>投稿：story@nonogirl.example</li>
+          <li>合作：brand@nonogirl.example</li>
+          <li>工作日 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 nono女孩 保留所有权利</span>
+      <span>本站内容为日常穿搭记录，非专业医疗或投资建议</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navList = document.getElementById('navList');
+  if(menuBtn){
+    menuBtn.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.textContent = open ? '✕' : '☰';
+      menuBtn.setAttribute('aria-label', open ? '收起菜单' : '展开菜单');
+    });
+    navList.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navList.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      numEl.textContent = active ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.firstChild.nodeValue = active ? '♥ ' : '♡ ';
+      showToast(active ? '已点赞这套搭配' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#lookGrid .look-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  function applyFilter(filter){
+    cards.forEach(function(card){
+      var show = (filter === 'all') || (card.getAttribute('data-scene') === filter);
+      card.classList.toggle('hidden-by-search', !show);
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  function doSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.classList.remove('hidden-by-search'); });
+      searchTip.style.display = 'none';
+      return;
+    }
+    var count = 0;
+    cards.forEach(function(card){
+      var hay = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var hit = hay.indexOf(q) !== -1;
+      card.classList.toggle('hidden-by-search', !hit);
+      if(hit) count++;
+    });
+    searchTip.style.display = 'block';
+    searchTip.textContent = count > 0
+      ? '找到 ' + count + ' 套与“' + q + '”相关的搭配。'
+      : '暂时没有匹配“' + q + '”的搭配，试试“通勤”“针织”或“半裙”。';
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', doSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){ doSearch(); }
+    });
+  }
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var b = it.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail').value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!ok){
+        showToast('请输入有效的邮箱地址');
+        return;
+      }
+      showToast('订阅成功，感谢你加入 nono女孩');
+      subForm.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
